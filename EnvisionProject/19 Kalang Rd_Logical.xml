@@ -1,0 +1,930 @@
+﻿<LogicalExport job="19 Kalang Rd" date="2026-11-08" id="Root" time="12:00:38" category="Group" folder_guid="B09A5352-5F32-441B-8ED8-ECE1783DA769">
+<Area location="" template="" area_guid="8858E762-64A7-401C-AA61-352370B40166" set_point_lux="0" commissioning_status="0" channel_count="1" name="Living" id="2" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Living" type="0" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="ED13D5CC-825E-4927-AC11-960C42028CE9" set_point_lux="0" commissioning_status="0" channel_count="4" name="Kitchen" id="3" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Bench Down Lights" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Kitchen" type="3" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Dining" type="3" id="3" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Pantry" type="1" id="4" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+<ChannelLevel type="15" id="3" level="254" exclude="0"/>
+<ChannelLevel type="15" id="4" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+<ChannelLevel type="15" id="3" level="175" exclude="0"/>
+<ChannelLevel type="15" id="4" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+<ChannelLevel type="15" id="3" level="100" exclude="0"/>
+<ChannelLevel type="15" id="4" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+<ChannelLevel type="15" id="4" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="0" exclude="1"/>
+<ChannelLevel type="15" id="4" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="0" exclude="1"/>
+<ChannelLevel type="15" id="4" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="0" exclude="1"/>
+<ChannelLevel type="15" id="4" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+<ChannelLevel type="15" id="4" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="332D82AC-F55F-4C98-A2FD-23B39A60723E" set_point_lux="0" commissioning_status="0" channel_count="2" name="Laundry" id="4" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Laundry Fan" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Laundry Light" type="0" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="6BA0EE36-035A-4D35-B489-844957CE0D2E" set_point_lux="0" commissioning_status="0" channel_count="3" name="Downstairs Bathroom" id="5" description="" category="Lighting" preset_count="8">
+<Channel location="" name="D/S Bath Fan" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="D/S Bath Heat" type="3" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="D/S Bath Light" type="0" id="3" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+<ChannelLevel type="15" id="3" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+<ChannelLevel type="15" id="3" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+<ChannelLevel type="15" id="3" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="CF6F7BF6-9934-4B15-93FF-65F2A0F603CF" set_point_lux="0" commissioning_status="0" channel_count="1" name="Downstairs Hallway" id="6" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Hallway" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="8D11E92C-4670-48BD-A214-25DFC7C87443" set_point_lux="0" commissioning_status="0" channel_count="1" name="Terrace" id="7" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Terrace Down Lights" type="0" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="223D8E98-9AE1-4ECC-8EAD-A741CF0BCC4F" set_point_lux="0" commissioning_status="0" channel_count="2" name="Front Entry" id="8" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Front Door" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Pathway" type="3" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+<ChannelLevel type="15" id="2" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+<ChannelLevel type="15" id="2" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+<ChannelLevel type="15" id="2" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+<ChannelLevel type="15" id="2" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="381D9536-D02F-44E5-A9D8-FE33935A1E03" set_point_lux="0" commissioning_status="0" channel_count="3" name="Office" id="9" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Office 1" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Office 2" type="3" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Office 3" type="3" id="3" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+<ChannelLevel type="15" id="3" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+<ChannelLevel type="15" id="3" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+<ChannelLevel type="15" id="3" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+<ChannelLevel type="15" id="2" level="200" exclude="0"/>
+<ChannelLevel type="15" id="3" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+<ChannelLevel type="15" id="2" level="150" exclude="0"/>
+<ChannelLevel type="15" id="3" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+<ChannelLevel type="15" id="2" level="125" exclude="0"/>
+<ChannelLevel type="15" id="3" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+<ChannelLevel type="15" id="2" level="50" exclude="0"/>
+<ChannelLevel type="15" id="3" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="7443C30D-282F-4AD4-9CD5-01ADD0088009" set_point_lux="0" commissioning_status="0" channel_count="1" name="Garage" id="10" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Garage" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="E3815E09-C9F6-4C69-8A22-38B8221A57F8" set_point_lux="0" commissioning_status="0" channel_count="1" name="Store Room" id="11" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Store Room (Under Stairs)" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="6EA7BAC8-CA1D-4BA9-98E0-D99F517176F7" set_point_lux="0" commissioning_status="0" channel_count="2" name="Stairs" id="12" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Step Lights" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Stairs Pendant" type="1" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+<ChannelLevel type="15" id="2" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+<ChannelLevel type="15" id="2" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+<ChannelLevel type="15" id="2" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="5AC44CF8-6FF7-44A1-85E8-21E1DCE791C9" set_point_lux="0" commissioning_status="0" channel_count="1" name="Upstairs Hallway" id="13" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="B127174A-3C0D-46FA-9142-C96C19F72DB8" set_point_lux="0" commissioning_status="0" channel_count="5" name="Upstairs Bathroom" id="14" description="" category="Lighting" preset_count="8">
+<Channel location="" name="U/S Bath Fan" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="U/S Bath Heat 1" type="3" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="U/S Bath Heat 2" type="3" id="3" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="U/S Bath LEDs" type="1" id="4" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="U/S Bath Halogen" type="1" id="5" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+<ChannelLevel type="15" id="3" level="254" exclude="0"/>
+<ChannelLevel type="15" id="4" level="254" exclude="0"/>
+<ChannelLevel type="15" id="5" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+<ChannelLevel type="15" id="3" level="175" exclude="0"/>
+<ChannelLevel type="15" id="4" level="175" exclude="0"/>
+<ChannelLevel type="15" id="5" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+<ChannelLevel type="15" id="3" level="100" exclude="0"/>
+<ChannelLevel type="15" id="4" level="100" exclude="0"/>
+<ChannelLevel type="15" id="5" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+<ChannelLevel type="15" id="4" level="0" exclude="0"/>
+<ChannelLevel type="15" id="5" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="0" exclude="1"/>
+<ChannelLevel type="15" id="4" level="200" exclude="0"/>
+<ChannelLevel type="15" id="5" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="0" exclude="1"/>
+<ChannelLevel type="15" id="4" level="150" exclude="0"/>
+<ChannelLevel type="15" id="5" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+<ChannelLevel type="15" id="2" level="0" exclude="1"/>
+<ChannelLevel type="15" id="3" level="0" exclude="1"/>
+<ChannelLevel type="15" id="4" level="125" exclude="0"/>
+<ChannelLevel type="15" id="5" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+<ChannelLevel type="15" id="4" level="50" exclude="0"/>
+<ChannelLevel type="15" id="5" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="45F493DE-D85D-4E4C-8F51-AD5322950A18" set_point_lux="0" commissioning_status="0" channel_count="1" name="Master Bedroom" id="15" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="BBE02AA0-2D6F-4ABE-8026-93DDE622C068" set_point_lux="0" commissioning_status="0" channel_count="1" name="Jenny's Bedroom" id="16" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="B50043FF-CCD5-40CD-BE06-245CCCE3E0A4" set_point_lux="0" commissioning_status="0" channel_count="1" name="Max's Bedroom" id="17" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="CCD93042-2C65-4109-B772-7262D684F50A" set_point_lux="0" commissioning_status="0" channel_count="1" name="Aurelia's Bedroom" id="18" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="8E1AFFB2-1150-436D-9643-158CD2E21B63" set_point_lux="0" commissioning_status="0" channel_count="1" name="Madeline's Bedroom" id="19" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="B3CD549D-51CC-49D5-ACA4-54A834727705" set_point_lux="0" commissioning_status="0" channel_count="1" name="Christmas Lights" id="20" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Christmas GPO" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="80CDB2F7-1C6F-4FEB-9770-06902B20636E" set_point_lux="0" commissioning_status="0" channel_count="1" name="Door Bell" id="21" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Door Bell GPO" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="43D52051-0BB4-41C0-B7D8-5CAC1528F08E" set_point_lux="0" commissioning_status="0" channel_count="3" name="Lounge Room" id="22" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="1" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Channel 2" type="1" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Channel 3" type="1" id="3" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+<ChannelLevel type="15" id="3" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+<ChannelLevel type="15" id="3" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+<ChannelLevel type="15" id="3" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+<ChannelLevel type="15" id="3" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+<ChannelLevel type="15" id="2" level="200" exclude="0"/>
+<ChannelLevel type="15" id="3" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+<ChannelLevel type="15" id="2" level="150" exclude="0"/>
+<ChannelLevel type="15" id="3" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+<ChannelLevel type="15" id="2" level="125" exclude="0"/>
+<ChannelLevel type="15" id="3" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+<ChannelLevel type="15" id="2" level="50" exclude="0"/>
+<ChannelLevel type="15" id="3" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="55FF7E3E-8FE0-4FEF-B689-D81E8C1A6654" set_point_lux="0" commissioning_status="0" channel_count="1" name="Backyard" id="23" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Backyard Flood Light" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="0" exclude="1"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="2B6BA2C4-AEA4-4D85-983C-59A7C2ADEF3B" set_point_lux="0" commissioning_status="0" channel_count="1" name="Side Yard" id="24" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Grassed Area" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="4421EAE3-1687-46D3-BD75-69275A752D9A" set_point_lux="0" commissioning_status="0" channel_count="1" name="Driveway" id="25" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Driveway Floodlight" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="79D95477-CCCF-4E64-8B00-4F97A1C6866D" set_point_lux="0" commissioning_status="0" channel_count="2" name="Pool" id="26" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Pool coloured LEDs" type="3" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Pool-Channel 2" type="3" id="2" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+<ChannelLevel type="15" id="2" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+<ChannelLevel type="15" id="2" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+<ChannelLevel type="15" id="2" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+<ChannelLevel type="15" id="2" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+<ChannelLevel type="15" id="2" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+<ChannelLevel type="15" id="2" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+<ChannelLevel type="15" id="2" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+<ChannelLevel type="15" id="2" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="E06195E1-F69A-464A-8153-E3059FF4BE4C" set_point_lux="0" commissioning_status="0" channel_count="5" name="Unused physical channels" id="99" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Spare" type="3" id="8" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Spare" type="3" id="9" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Spare" type="3" id="10" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Spare" type="3" id="11" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Channel location="" name="Spare" type="3" id="12" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="8" level="254" exclude="0"/>
+<ChannelLevel type="15" id="9" level="254" exclude="0"/>
+<ChannelLevel type="15" id="10" level="254" exclude="0"/>
+<ChannelLevel type="15" id="11" level="254" exclude="0"/>
+<ChannelLevel type="15" id="12" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="8" level="175" exclude="0"/>
+<ChannelLevel type="15" id="9" level="175" exclude="0"/>
+<ChannelLevel type="15" id="10" level="175" exclude="0"/>
+<ChannelLevel type="15" id="11" level="175" exclude="0"/>
+<ChannelLevel type="15" id="12" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="8" level="100" exclude="0"/>
+<ChannelLevel type="15" id="9" level="100" exclude="0"/>
+<ChannelLevel type="15" id="10" level="100" exclude="0"/>
+<ChannelLevel type="15" id="11" level="100" exclude="0"/>
+<ChannelLevel type="15" id="12" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="8" level="0" exclude="0"/>
+<ChannelLevel type="15" id="9" level="0" exclude="0"/>
+<ChannelLevel type="15" id="10" level="0" exclude="0"/>
+<ChannelLevel type="15" id="11" level="0" exclude="0"/>
+<ChannelLevel type="15" id="12" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="8" level="200" exclude="0"/>
+<ChannelLevel type="15" id="9" level="200" exclude="0"/>
+<ChannelLevel type="15" id="10" level="200" exclude="0"/>
+<ChannelLevel type="15" id="11" level="200" exclude="0"/>
+<ChannelLevel type="15" id="12" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="8" level="150" exclude="0"/>
+<ChannelLevel type="15" id="9" level="150" exclude="0"/>
+<ChannelLevel type="15" id="10" level="150" exclude="0"/>
+<ChannelLevel type="15" id="11" level="150" exclude="0"/>
+<ChannelLevel type="15" id="12" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="8" level="125" exclude="0"/>
+<ChannelLevel type="15" id="9" level="125" exclude="0"/>
+<ChannelLevel type="15" id="10" level="125" exclude="0"/>
+<ChannelLevel type="15" id="11" level="125" exclude="0"/>
+<ChannelLevel type="15" id="12" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="8" level="50" exclude="0"/>
+<ChannelLevel type="15" id="9" level="50" exclude="0"/>
+<ChannelLevel type="15" id="10" level="50" exclude="0"/>
+<ChannelLevel type="15" id="11" level="50" exclude="0"/>
+<ChannelLevel type="15" id="12" level="50" exclude="0"/>
+</Preset>
+</Area>
+<Area location="" template="" area_guid="0068BFB5-EA43-4BBA-91D4-7B2A195E15FD" set_point_lux="0" commissioning_status="0" channel_count="0" name="Virtual - Upstairs Bathroom" id="114" description="Virtual area for upstairs bathroom" category="System" preset_count="8">
+<Preset name="High" type="0" id="1"/>
+<Preset name="Medium" type="0" id="2"/>
+<Preset name="Low" type="0" id="3"/>
+<Preset name="Off" type="0" id="4"/>
+<Preset name="Preset 5" type="0" id="5"/>
+<Preset name="Preset 6" type="0" id="6"/>
+<Preset name="Preset 7" type="0" id="7"/>
+<Preset name="Preset 8" type="0" id="8"/>
+</Area>
+<Area location="" template="" area_guid="B7D662F6-728B-47BC-B807-1EF09C4B7CBB" set_point_lux="0" commissioning_status="0" channel_count="1" name="Global" id="250" description="" category="Lighting" preset_count="8">
+<Channel location="" name="Channel 1" type="0" id="1" description="" min_colour_temp="2000" category="Lighting" max_colour_temp="7000"/>
+<Preset name="High" type="0" id="1">
+<ChannelLevel type="15" id="1" level="254" exclude="0"/>
+</Preset>
+<Preset name="Medium" type="0" id="2">
+<ChannelLevel type="15" id="1" level="175" exclude="0"/>
+</Preset>
+<Preset name="Low" type="0" id="3">
+<ChannelLevel type="15" id="1" level="100" exclude="0"/>
+</Preset>
+<Preset name="Off" type="0" id="4">
+<ChannelLevel type="15" id="1" level="0" exclude="0"/>
+</Preset>
+<Preset name="Preset 5" type="0" id="5">
+<ChannelLevel type="15" id="1" level="200" exclude="0"/>
+</Preset>
+<Preset name="Preset 6" type="0" id="6">
+<ChannelLevel type="15" id="1" level="150" exclude="0"/>
+</Preset>
+<Preset name="Preset 7" type="0" id="7">
+<ChannelLevel type="15" id="1" level="125" exclude="0"/>
+</Preset>
+<Preset name="Preset 8" type="0" id="8">
+<ChannelLevel type="15" id="1" level="50" exclude="0"/>
+</Preset>
+</Area>
+</LogicalExport>
